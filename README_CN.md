@@ -7,8 +7,9 @@
 在文档编辑器中直接将文字转换为可编辑的 SVG 信息图和 PowerPoint 幻灯片。  
 本地优先的开源 Web 应用，支持 BYOK / 本地 Ollama，并内置面向 Claude Code、Cursor 与 Antigravity 的 MCP Server。
 
-[English](./README.md) · [简体中文](./README_CN.md)
+[在线体验](https://inkspark-nine.vercel.app) · [English](./README.md) · [简体中文](./README_CN.md)
 
+[![在线体验](https://img.shields.io/badge/在线体验-inkspark--nine.vercel.app-4F46E5.svg?style=flat-square)](https://inkspark-nine.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
 [![Built with AntV Infographic](https://img.shields.io/badge/Engine-AntV%20Infographic-green.svg?style=flat-square)](https://github.com/antvis/infographic)
 [![MCP Server](https://img.shields.io/badge/MCP-stdio-black.svg?style=flat-square)](#mcp-server)

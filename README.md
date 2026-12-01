@@ -7,8 +7,9 @@
 Turn plain text into editable SVG infographics and PowerPoint slides directly inside a document editor.  
 Local-first web app with BYOK / Ollama support and an MCP server for Claude Code, Cursor, and Antigravity.
 
-[English](./README.md) · [简体中文](./README_CN.md)
+[Live Demo](https://inkspark-nine.vercel.app) · [English](./README.md) · [简体中文](./README_CN.md)
 
+[![Live Demo](https://img.shields.io/badge/Demo-inkspark--nine.vercel.app-4F46E5.svg?style=flat-square)](https://inkspark-nine.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
 [![Built with AntV Infographic](https://img.shields.io/badge/Engine-AntV%20Infographic-green.svg?style=flat-square)](https://github.com/antvis/infographic)
 [![MCP Server](https://img.shields.io/badge/MCP-stdio-black.svg?style=flat-square)](#mcp-server)
