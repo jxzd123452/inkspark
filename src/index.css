@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    --font-hand: 'LXGW WenKai', 'Inter', 'Noto Sans SC', cursive, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #fbfbfa;
+    color: #18181b;
+    margin: 0;
+  }
+}
+
+/* Studio document editor typography */
+.inkspark-editor .ProseMirror {
+  outline: none;
+  min-height: 60vh;
+  padding-bottom: 120px;
+}
+
+.inkspark-editor .ProseMirror h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #111827;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.inkspark-editor .ProseMirror h2 {
+  font-size: 1.375rem;
+  line-height: 1.35;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  color: #18181b;
+  margin-top: 2rem;
+  margin-bottom: 0.65rem;
+}
+
+.inkspark-editor .ProseMirror h3 {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #27272a;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.inkspark-editor .ProseMirror p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #3f3f46;
+  margin-top: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.inkspark-editor .ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.75rem 0;
+}
+
+.inkspark-editor .ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 0.75rem 0;
+}
+
+.inkspark-editor .ProseMirror li {
+  line-height: 1.75;
+  color: #3f3f46;
+  margin: 0.25rem 0;
+}
+
+.inkspark-editor .ProseMirror li p {
+  margin: 0.15rem 0;
+}
+
+.inkspark-editor .ProseMirror blockquote {
+  border-left: 3px solid #6366f1;
+  background: #f5f5ff;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #374151;
+}
+
+.inkspark-editor .ProseMirror code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: #f4f4f5;
+  color: #4f46e5;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.3rem;
+}
+
+.inkspark-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #a1a1aa;
+  pointer-events: none;
+  height: 0;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* Subtle checkerboard for transparent preview */
+.bg-checkerboard {
+  background-image: linear-gradient(45deg, #f4f4f5 25%, transparent 25%),
+    linear-gradient(-45deg, #f4f4f5 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f4f4f5 75%),
+    linear-gradient(-45deg, transparent 75%, #f4f4f5 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}

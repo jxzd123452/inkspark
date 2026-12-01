@@ -1,0 +1,43 @@
+{
+  "name": "inkspark",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Open-source Napkin AI alternative — Turn text into studio-grade, editable SVG infographics in seconds.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "inkspark-mcp": "./mcp/server.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "mcp": "node ./mcp/server.mjs"
+  },
+  "dependencies": {
+    "@antv/infographic": "latest",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@tiptap/extension-placeholder": "^2.11.5",
+    "@tiptap/pm": "^2.11.5",
+    "@tiptap/react": "^2.11.5",
+    "@tiptap/starter-kit": "^2.11.5",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.0.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
