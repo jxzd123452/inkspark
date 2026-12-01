@@ -16,7 +16,7 @@
 </div>
 
 <p align="center">
-  <img src="./docs/assets/hero-studio.png" alt="InkSpark 界面预览" width="100%" />
+  <img src="./docs/assets/hero-zh.png" alt="InkSpark 中文界面预览" width="100%" />
 </p>
 
 ## 简介
@@ -40,19 +40,15 @@ InkSpark 基于 [TipTap](https://tiptap.dev/) 富文本编辑器和蚂蚁开源�
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/assets/studio-flow.png" alt="InkSpark 流程图卡片" width="100%" />
-      <p align="center"><sub>内联矢量卡片，支持一键换版式、配色与导出</sub></p>
-    </td>
-    <td width="50%" valign="top">
       <img src="./docs/assets/workflow-sketch.svg" alt="InkSpark MCP 生成的手绘 SVG" width="100%" />
       <p align="center"><sub>通过 <code>inkspark-mcp</code> 在 Node 端直接渲染的手绘 SVG</sub></p>
     </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/architecture.svg" alt="InkSpark 架构图" width="100%" />
+      <p align="center"><sub>使用 AntV Infographic SSR 直出的架构树图</sub></p>
+    </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="./docs/assets/architecture.svg" alt="InkSpark 架构图" width="88%" />
-</p>
 
 ## 快速开始
 

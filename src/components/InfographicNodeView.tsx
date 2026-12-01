@@ -561,7 +561,7 @@ export function InfographicNodeView({
             </div>
 
             {/* Instant 1-Click Variant Chips */}
-            <div className="hidden lg:flex items-center gap-1 border-l border-zinc-200 pl-2">
+            <div className="hidden 2xl:flex items-center gap-1 border-l border-zinc-200 pl-2">
               {quickVariants.map((variant) => {
                 const isActive = variant.id === attrs.templateId;
                 return (

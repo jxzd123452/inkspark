@@ -402,7 +402,7 @@ export const TipTapEditor = forwardRef<TipTapEditorHandle, TipTapEditorProps>(
         ref={wrapperRef}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
-        className="inkspark-editor relative mx-auto w-full max-w-[880px] px-8 py-8 sm:px-14"
+        className="inkspark-editor relative mx-auto w-full max-w-[960px] px-8 py-6 sm:px-12"
       >
         {/* Signature Napkin AI Left-Gutter ⚡ Spark Button */}
         {hoveredBlock && (

@@ -295,14 +295,15 @@ export function generateLocallyFromText(
     .map((l) => l.trim())
     .filter(Boolean);
 
-  // Detect leading intro before colon (e.g. "一个高效的 AI 团队增长闭环由四个核心环节构成：A；B；C；D")
+  // Detect leading intro before colon (skip if text starts directly with "Step 1:" / "1.")
   let introTitle = '';
   let bodyForItems = text;
   const firstColonIdx = text.search(/[：:]/);
   if (
     rawLines.length <= 2 &&
     firstColonIdx > 3 &&
-    firstColonIdx < Math.min(48, text.length * 0.45)
+    firstColonIdx < Math.min(48, text.length * 0.45) &&
+    !/^(Step|Phase)\s*1\b/i.test(text)
   ) {
     const beforeColon = text.slice(0, firstColonIdx).trim();
     const afterColon = text.slice(firstColonIdx + 1).trim();
@@ -391,7 +392,7 @@ export function generateLocallyFromText(
     segments = startsWithHeading ? rawLines.slice(1) : rawLines;
   } else {
     segments = bodyForItems
-      .split(/[。！？；;!\n→]+|(?:\s+-\s+)/)
+      .split(/[。！？；;!\n→]+|(?:\.\s+)|(?:\s+-\s+)/)
       .map((s) => s.trim())
       .filter((s) => s.length >= 4);
     if (segments.length < 3) {

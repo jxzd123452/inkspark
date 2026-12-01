@@ -137,13 +137,13 @@ export const InfographicCanvas = forwardRef<
         });
       }
 
-      // Ensure responsive SVG scales cleanly without overflowing column width
+      // Ensure responsive SVG scales cleanly at refined studio proportions
       const svgEl = el.querySelector('svg');
       if (svgEl) {
         svgEl.style.width = '100%';
         svgEl.style.maxWidth = '100%';
         svgEl.style.height = isFixedRatio ? '100%' : 'auto';
-        svgEl.style.maxHeight = isFixedRatio ? '100%' : '560px';
+        svgEl.style.maxHeight = isFixedRatio ? '100%' : '420px';
         svgEl.style.display = 'block';
       }
 

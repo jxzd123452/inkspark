@@ -16,7 +16,7 @@ Local-first web app with BYOK / Ollama support and an MCP server for Claude Code
 </div>
 
 <p align="center">
-  <img src="./docs/assets/hero-studio.png" alt="InkSpark editor and inline infographic generation" width="100%" />
+  <img src="./docs/assets/hero-en.png" alt="InkSpark editor and inline infographic generation" width="100%" />
 </p>
 
 ## Overview
@@ -40,19 +40,15 @@ Everything runs in the browser with no backend server required. You can try it i
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/assets/studio-flow.png" alt="Process flow card in InkSpark" width="100%" />
-      <p align="center"><sub>Inline editable SVG card with layout, theme, palette, and export controls</sub></p>
+      <img src="./docs/assets/workflow-sketch.svg" alt="Hand-drawn SVG rendered by InkSpark MCP" width="100%" />
+      <p align="center"><sub>Hand-drawn sketch SVG rendered directly in Node via <code>inkspark-mcp</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/assets/workflow-sketch.svg" alt="Hand-drawn SVG rendered by InkSpark MCP" width="100%" />
-      <p align="center"><sub>Hand-drawn SVG rendered directly in Node via <code>inkspark-mcp</code></sub></p>
+      <img src="./docs/assets/architecture.svg" alt="InkSpark architecture diagram" width="100%" />
+      <p align="center"><sub>Architecture tree rendered with AntV Infographic SSR</sub></p>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="./docs/assets/architecture.svg" alt="InkSpark architecture diagram" width="88%" />
-</p>
 
 ## Quick Start
 

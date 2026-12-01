@@ -131,6 +131,45 @@ export function createDemoDocuments(): InkDocument[] {
     },
   };
 
+  const doc3VisualFlow: Omit<InfographicBlockAttrs, 'customDsl'> = {
+    id: 'demo-vis-4a',
+    sourceText:
+      'From Rough Notes to Editable Slides: Paste meeting notes or specs, click Spark to generate structured SVG layouts, refine labels or swap icons inline, and export 3x PNG, SVG, or native PowerPoint.',
+    templateId: 'list-row-horizontal-icon-arrow',
+    category: 'sequence',
+    styleMode: 'clean',
+    paletteId: 'mckinsey-indigo',
+    aspectRatio: 'auto',
+    transparentBg: false,
+    structuredData: {
+      category: 'sequence',
+      title: 'From Rough Notes to Editable Slides',
+      desc: 'Inline document-to-infographic workflow running locally in your browser',
+      items: [
+        {
+          label: '1. Write or Paste',
+          desc: 'Drop notes, PRDs, or rough outlines into the editor',
+          icon: 'doc',
+        },
+        {
+          label: '2. Click Spark',
+          desc: 'Stream structured vector layouts directly below text',
+          icon: 'spark',
+        },
+        {
+          label: '3. Edit & Refine',
+          desc: 'Double-click text, swap icons, or chat to iterate',
+          icon: 'palette',
+        },
+        {
+          label: '4. Export Anywhere',
+          desc: 'Copy 3x PNG, vector SVG, or native editable .pptx',
+          icon: 'rocket',
+        },
+      ],
+    },
+  };
+
   const doc3Visual: Omit<InfographicBlockAttrs, 'customDsl'> = {
     id: 'demo-vis-4',
     sourceText:
@@ -307,7 +346,7 @@ export function createDemoDocuments(): InkDocument[] {
     },
     {
       id: 'doc-en-arch',
-      title: 'InkSpark Architecture & Launch Playbook',
+      title: 'InkSpark Studio Workflow & Architecture',
       tag: 'English Demo',
       isDemo: true,
       createdAt: now - 3600_000 * 24,
@@ -318,32 +357,24 @@ export function createDemoDocuments(): InkDocument[] {
           {
             type: 'heading',
             attrs: { level: 1 },
-            content: [{ type: 'text', text: 'InkSpark Architecture & Launch Playbook' }],
+            content: [{ type: 'text', text: 'InkSpark Studio Workflow & Architecture' }],
           },
           {
             type: 'paragraph',
             content: [
               {
                 type: 'text',
-                text: 'InkSpark is an open-source, local-first Napkin AI alternative. Hover any paragraph and click the lightning spark on the left margin — or highlight any text — to turn dry notes into crisp, editable SVG infographics.',
+                text: 'Hover any paragraph and click the ⚡ trigger on the left margin — or highlight text — to turn plain writing into editable SVG infographics and native PowerPoint slides.',
               },
             ],
           },
-          makeBlock(doc3Visual),
+          makeBlock(doc3VisualFlow),
           {
             type: 'heading',
             attrs: { level: 2 },
-            content: [{ type: 'text', text: 'Try Generating From This Paragraph' }],
+            content: [{ type: 'text', text: 'Local-First System Architecture' }],
           },
-          {
-            type: 'paragraph',
-            content: [
-              {
-                type: 'text',
-                text: 'Step 1: Paste rough meeting notes or technical specs. Step 2: Select a paragraph and click Spark Visual to generate multiple layouts. Step 3: Double-click any label to refine wording and pick your brand palette. Step 4: Copy 3x crisp PNG or export editable SVG straight into Figma or slides.',
-              },
-            ],
-          },
+          makeBlock(doc3Visual),
         ],
       },
     },
